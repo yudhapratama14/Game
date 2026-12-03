@@ -1,0 +1,9 @@
+/* ===== dbo-bawah-css ===== */
+html body #promoEnd{grid-template-columns:minmax(0,1fr)}
+html body #promoEnd>*{min-width:0;max-width:100%;box-sizing:border-box}
+html body #promoEnd .kopi-thanks,html body #promoEnd .kopi-quote,html body #promoEnd .kopi-wall{min-width:0;max-width:100%}
+html body #promoEnd .kopi-tx,html body #promoEnd .bk-tx{min-width:0}
+
+html body .dbo-end{display:block;margin:22px 0 8px;padding:0 0 88px;min-width:0;max-width:100%}
+html body .dbo-end .dbo-btn{margin:0;max-width:100%;box-sizing:border-box}
+html body #lesson>.dbo-end{padding-bottom:88px}

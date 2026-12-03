@@ -1,0 +1,48 @@
+/* ===== no-maskot-tryout ===== */
+body:has(#view-tryout.is-active) .mkm,#view-tryout .mkm,#view-tryout .home-mascot,#view-tryout .ar-bf-say,#view-tryout .ar-bf-run,#ar .mkm,#ar .ar-bf-say,#ar .ar-bf-run{display:none !important}
+
+/* ===== polish-ux ===== */
+html{scroll-padding-top:72px}
+body{text-rendering:optimizeLegibility}
+.btn,.nav-btn,button.chip,.lc,.pk{-webkit-tap-highlight-color:transparent}
+.btn:focus-visible,.nav-btn:focus-visible,.lc:focus-visible,summary:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:12px}
+#lesson p,#lesson li{line-height:1.75}
+#lesson h4{margin-top:22px;margin-bottom:8px;letter-spacing:.005em}
+#lesson .tbw{border-radius:14px;box-shadow:inset 0 0 0 1px #E3E6EB;scrollbar-width:thin}
+#lesson table.tb tbody tr:nth-child(even){background:rgba(20,30,50,.025)}
+#lesson table.tb td,#lesson table.tb th{padding:10px 12px;vertical-align:top}
+details>summary{transition:background .2s}
+details[open]>summary{background:rgba(20,30,50,.04)}
+#uxBar{position:fixed;left:0;top:0;height:3px;width:0;background:var(--brand);z-index:9999;transition:width .12s linear;pointer-events:none}
+html body .lf{right:22px;bottom:calc(var(--bottombar-h,64px) + 34px + 68px + env(safe-area-inset-bottom,0px));transition:bottom .28s cubic-bezier(.3,.8,.3,1)}
+html body.nav-away .lf{bottom:calc(22px + 68px + env(safe-area-inset-bottom,0px))}
+html body button.sg-up{display:none!important}
+html body .kp-ov .kp-box{border:0;border-radius:26px;background:#fff;box-shadow:0 24px 60px rgba(16,24,40,.22),0 2px 6px rgba(16,24,40,.06)}
+html body .kp-ov .kp-hero{background:linear-gradient(180deg,#FFF3DC 0%,#FFF9EE 100%);border-bottom:0}
+html body .kp-ov .kp-hero-ic{border:0;background:#fff;box-shadow:0 2px 8px rgba(176,120,30,.18)}
+html body .kp-ov .kp-x{border:0;background:rgba(17,20,24,.06);color:var(--ink);transition:background .15s}
+html body .kp-ov .kp-x:hover{background:rgba(17,20,24,.1)}
+html body .kp-ov .kp-pick{margin:8px 0 14px;font-size:calc(12px * var(--fs,1));color:#8A919B}
+html body .kp-ov .kp-tabs{display:flex;flex-wrap:nowrap;gap:2px;padding:4px;border:0;border-radius:14px;background:#F1F2F5;overflow-x:auto;scrollbar-width:none}
+html body .kp-ov .kp-tabs::-webkit-scrollbar{display:none}
+html body .kp-ov .kp-tab{flex:1 0 auto;border-radius:10px;font-weight:600;color:#6A717B;white-space:nowrap}
+html body .kp-ov .kp-tab.is-on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(16,24,40,.14)}
+html body .kp-ov .kp-pane{margin-top:12px}
+html body .kp-ov .kp-rek{padding:16px 18px;border:1px solid #ECEEF2;border-radius:18px;background:#fff}
+html body .kp-ov .kp-rek small{font-size:calc(11px * var(--fs,1));font-weight:700;letter-spacing:.09em;color:#8A919B}
+html body .kp-ov .kp-no{margin:8px 0 2px;font-size:calc(22px * var(--fs,1));font-weight:700;letter-spacing:.07em}
+html body .kp-ov .kp-an{font-size:calc(13px * var(--fs,1));color:#7A818B}
+html body .kp-ov .kp-salin{margin-top:14px;padding:13px 14px;border:0;border-radius:14px;background:#F1F2F5;color:var(--ink);font-weight:700;box-shadow:none}
+html body .kp-ov .kp-app{margin-top:14px;gap:8px}
+html body .kp-ov .kp-app a{border:0;border-radius:12px;padding:12px 8px;box-shadow:none}
+html body .kp-ov .kp-app a.kp-big{padding:15px 12px;border-radius:14px;background:var(--ora,#F8B461);color:var(--ink);font-size:calc(15px * var(--fs,1));font-weight:700;transition:transform .12s,filter .15s}
+html body .kp-ov .kp-app a.kp-big:hover{filter:brightness(.97)}
+html body .kp-ov .kp-app a.kp-big:active{transform:scale(.98)}
+html body .kp-ov .kp-saw{font-size:calc(13px * var(--fs,1));line-height:1.5;color:#6A717B}
+html body .kp-ov .kp-trust{margin:14px 0 0;padding:0 8px;border-radius:0;background:none;font-size:calc(12px * var(--fs,1));color:#8A919B}
+html body .kp-ov .kp-box .kp-done,html body .kp-ov .kp-done{margin-top:14px;padding:14px;border:0;border-radius:14px;box-shadow:none;font-size:calc(14.5px * var(--fs,1));font-weight:700;transition:transform .12s,filter .15s}
+html body .kp-ov .kp-done:active{transform:scale(.985)}
+html body .kp-ov .kp-box .kp-hint{font-size:calc(12.5px * var(--fs,1))}
+html body .kp-ov .kp-tab{padding:9px 6px;font-size:calc(12.5px * var(--fs,1))}
+html body .kp-ov .kp-qr{text-align:center}
+html body .kp-ov .kp-qris{display:block;width:100%;max-width:290px;height:auto;margin:12px auto 0;border-radius:20px;box-shadow:0 0 0 1px #ECEEF2;-webkit-touch-callout:default}

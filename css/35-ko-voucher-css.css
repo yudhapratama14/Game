@@ -1,0 +1,105 @@
+/* ===== ko-voucher-css ===== */
+html body #kopiHome .kopi-offer{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:10px;row-gap:1px;align-items:center;margin-top:10px;padding:9px 10px;max-width:none;border:1.5px solid #14161C;border-radius:14px;box-shadow:0 2px 0 #14161C;background:linear-gradient(160deg,#FFFDF4 0%,#FFF0C4 100%)}
+html body #kopiHome .kopi-offer .ko-bd{display:contents}
+html body #kopiHome .kopi-offer .ko-ic{grid-column:1;grid-row:1/4;width:34px;height:34px;border-radius:10px;border:1.5px solid #14161C;background:linear-gradient(145deg,#FFE9A8,#F6C453);box-shadow:1px 2px 0 #14161C;font-size:calc(17px * var(--fs,1));transform:rotate(-6deg)}
+html body #kopiHome .kopi-offer .ko-k{grid-column:2;grid-row:1;justify-self:start;padding:0;background:none;color:#8A6A1F;font-size:calc(9.5px * var(--fs,1));letter-spacing:.08em}
+html body #kopiHome .kopi-offer .ko-t{grid-column:2;grid-row:2;font-size:calc(14px * var(--fs,1));line-height:1.25}
+html body #kopiHome .kopi-offer .ko-s{grid-column:2;grid-row:3;margin:2px 0 0;font-size:calc(12px * var(--fs,1));line-height:1.4;color:#5E4B2B}
+html body #kopiHome .kopi-offer .ko-s b{display:inline;padding:0;border-radius:0;background:none;color:#14161C;font-weight:800;white-space:nowrap}
+html body #kopiHome .kopi-offer .pv-btn{grid-column:3;grid-row:1/4;display:inline-flex!important;align-items:center;justify-content:center;gap:5px;width:auto!important;min-height:34px;margin:0!important;padding:4px 11px!important;border:1.5px solid #14161C!important;border-radius:10px!important;background:#fff!important;color:#14161C!important;font:800 calc(12.5px * var(--fs,1))/1.2 inherit;box-shadow:0 2px 0 #14161C;cursor:pointer;transition:transform .15s,box-shadow .15s}
+html body #kopiHome .kopi-offer .pv-btn:hover{background:#FFF8E4!important;transform:translateY(-1px);box-shadow:0 3px 0 #14161C}
+html body #kopiHome .kopi-offer .pv-btn:active{transform:translateY(1px);box-shadow:0 1px 0 #14161C}
+html body #kopiHome .kopi-offer .pv-btn .pv-th{display:none}
+html body #kopiHome .kopi-offer .pv-btn span{flex:none;text-align:left}
+html body #kopiHome .kopi-offer .pv-btn .pv-ey{width:16px!important;height:16px!important}
+html[data-theme=dark] body #kopiHome .kopi-offer{border-color:#4A4128;box-shadow:0 2px 0 #4A4128;background:linear-gradient(160deg,#2C2614 0%,#1B2030 100%)}
+html[data-theme=dark] body #kopiHome .kopi-offer .ko-ic{border-color:#4A4128;box-shadow:1px 2px 0 #4A4128;background:linear-gradient(145deg,#5A4515,#3A2C0E)}
+html[data-theme=dark] body #kopiHome .kopi-offer .ko-k{background:none;color:#FFB02E}
+html[data-theme=dark] body #kopiHome .kopi-offer .ko-t,html[data-theme=dark] body #kopiHome .kopi-offer .ko-s b{color:#F4EAD0}
+html[data-theme=dark] body #kopiHome .kopi-offer .ko-s{color:#D8CBB0}
+html[data-theme=dark] body #kopiHome .kopi-offer .pv-btn{border-color:#FFB02E!important;background:rgba(255,176,46,.1)!important;color:#FFD98A!important;box-shadow:0 2px 0 #4A4128}
+@media (prefers-reduced-motion:reduce){html body #kopiHome .kopi-offer .pv-btn,html body #kopiHome .kopi-offer .pv-btn:hover{transition:none;transform:none}}
+
+/* ===== home-polish-css ===== */
+html body header.home .hero{border:1.5px solid #E1E6EE;background:linear-gradient(180deg,#FFFFFF 0%,#F7F9FD 100%);box-shadow:0 1px 2px rgba(16,44,82,.04),0 10px 28px -12px rgba(16,44,82,.14)}
+html body header.home .sg-bar{border:1.5px solid #E1E6EE;border-radius:18px;background:#fff;box-shadow:0 1px 2px rgba(16,44,82,.04),0 8px 22px -12px rgba(16,44,82,.16)}
+html body header.home .sg-bar:hover,html body header.home .sg-bar:focus-visible{border-color:#B9C6DB;box-shadow:0 1px 2px rgba(16,44,82,.05),0 12px 26px -12px rgba(16,44,82,.22)}
+html body header.home .sg-bar-tx{color:#6B7384;font-weight:500}
+html body header.home .sg-bar kbd{border:1px solid #DDE3EC;background:#F3F5F9;color:#5A6376;box-shadow:0 1px 0 rgba(16,44,82,.1)}
+html body header.home .tgt-day{margin-top:0;padding:14px 16px 15px;border:1.5px solid #E1E6EE;border-radius:18px;background:#fff;box-shadow:0 1px 2px rgba(16,44,82,.04),0 8px 22px -14px rgba(16,44,82,.14)}
+html body header.home .tgt-day .td-t{align-items:baseline;font-size:calc(14px * var(--fs,1))}
+html body header.home .tgt-day .td-t b{font-weight:700;letter-spacing:-.005em}
+html body header.home .tgt-day .td-t span{font-size:calc(13px * var(--fs,1));font-weight:600;font-variant-numeric:tabular-nums}
+html body header.home .tgt-day .td-bar{height:8px;margin-top:10px;background:#E8EDF5}
+html body header.home .tgt-day .td-bar i{background:linear-gradient(90deg,#1F4A86,#102C52);min-width:0}
+html body header.home .sg-quick{flex-wrap:nowrap;gap:8px;margin-top:0;padding:2px 2px 4px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+html body header.home .sg-quick::-webkit-scrollbar{display:none}
+html body header.home .sg-quick i{flex:none;font-size:calc(13px * var(--fs,1));font-weight:600;color:#7A8294}
+html body header.home .sg-quick button{flex:none;min-height:38px;padding:0 14px;border:1.5px solid #E1E6EE;background:#fff;color:#3E4658;font-size:calc(13px * var(--fs,1));font-weight:600;white-space:nowrap}
+html body header.home .sg-quick button:hover{transform:none;border-color:#B9C6DB;background:#F3F6FB;color:#102C52}
+html[data-theme=dark] body header.home .hero{border-color:var(--n-line,#2D3340);background:var(--surface,#171A21);box-shadow:none}
+html[data-theme=dark] body header.home .sg-bar,html[data-theme=dark] body header.home .tgt-day{border-color:var(--n-line,#2D3340);background:var(--surface,#171A21);box-shadow:none}
+html[data-theme=dark] body header.home .sg-bar-tx,html[data-theme=dark] body header.home .sg-quick i{color:#8C94A6}
+html[data-theme=dark] body header.home .sg-bar kbd{border-color:#3A4152;background:#222733;color:#B5BCCB;box-shadow:none}
+html[data-theme=dark] body header.home .tgt-day .td-bar{background:#252B38}
+html[data-theme=dark] body header.home .tgt-day .td-bar i{background:linear-gradient(90deg,#5B8DDB,#85AFE7)}
+html[data-theme=dark] body header.home .sg-quick button{border-color:var(--n-line,#2D3340);background:var(--surface,#171A21);color:#B9C8E6}
+html[data-theme=dark] body header.home .sg-quick button:hover{border-color:#444E6A;background:#1E2330;color:#85AFE7}
+
+/* ===== kp-rec-fix-css ===== */
+html body .kp-ov .kp-box .kp-rec{margin:14px 0 0;text-align:center}
+html body .kp-ov .kp-box .kp-rec-tg{display:inline-block;padding:6px 8px;border-radius:8px;color:#5B6B85;font:600 calc(13px*var(--fs,1))/1.4 var(--font,inherit);text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;text-align:center}
+html body .kp-ov .kp-box .kp-rec-tg:hover,html body .kp-ov .kp-box .kp-rec-tg[aria-expanded=true]{color:#102C52;text-decoration-style:solid}
+html body .kp-ov .kp-box .kp-rec-bd{margin-top:8px;padding:14px;border:1.5px solid #E3E8F0;border-radius:16px;background:#F6F8FC;text-align:left}
+html body .kp-ov .kp-box .kp-rec-bd[hidden]{display:none}
+html body .kp-ov .kp-box .kp-rec-bd .kp-note{margin:0 0 10px;font-size:calc(13px*var(--fs,1));font-weight:500;line-height:1.5;color:#4A5468}
+html body .kp-ov .kp-box .kp-rec-file{display:block;width:100%;margin:0 0 10px;font-size:calc(12.5px*var(--fs,1));color:#5B6B85}
+html body .kp-ov .kp-box .kp-rec-file::file-selector-button{margin-right:10px;padding:8px 14px;border:1.5px solid #D5DCE8;border-radius:10px;background:#fff;color:#102C52;font:700 calc(12.5px*var(--fs,1))/1.2 var(--font,inherit);cursor:pointer}
+html body .kp-ov .kp-box .kp-rec-go{display:block;width:100%;min-height:44px;padding:0 16px;border:0;border-radius:12px;background:#102C52;color:#FFD84A;font:800 calc(14px*var(--fs,1))/1.2 var(--font,inherit);cursor:pointer}
+html body .kp-ov .kp-box .kp-rec-go:disabled{opacity:.6;cursor:wait}
+html body .kp-ov .kp-box .kp-rec-msg{margin-top:8px;font-size:calc(12.5px*var(--fs,1));line-height:1.5;color:#2B3A55}
+html body .kp-ov .kp-box .kp-rec-msg:empty{display:none}
+html[data-theme=dark] body .kp-ov .kp-box .kp-rec-tg{color:#9DB4D6}
+html[data-theme=dark] body .kp-ov .kp-box .kp-rec-tg:hover,html[data-theme=dark] body .kp-ov .kp-box .kp-rec-tg[aria-expanded=true]{color:#CFE0FF}
+html[data-theme=dark] body .kp-ov .kp-box .kp-rec-bd{border-color:#2D3340;background:rgba(255,255,255,.05)}
+html[data-theme=dark] body .kp-ov .kp-box .kp-rec-bd .kp-note,html[data-theme=dark] body .kp-ov .kp-box .kp-rec-file{color:#C9D0DF}
+html[data-theme=dark] body .kp-ov .kp-box .kp-rec-file::file-selector-button{border-color:#3A4152;background:#222733;color:#E6ECF8}
+html[data-theme=dark] body .kp-ov .kp-box .kp-rec-go{background:#FFD84A;color:#102C52}
+html[data-theme=dark] body .kp-ov .kp-box .kp-rec-msg{color:#D9E2F7}
+
+/* ===== kopi-premium ===== */
+/* ===== Premium: Pesan dari yang sudah traktir ===== */
+html body section#kopiThanks.kopi-thanks{position:relative;border:1.5px solid transparent!important;border-radius:26px!important;background:radial-gradient(120% 100% at 0% 0%,#FFF6DA 0%,#FFFCF2 46%,#FFF8E6 100%) padding-box,linear-gradient(135deg,#F6DE95 0%,#C98A1B 38%,#F6DE95 62%,#B9770E 100%) border-box!important;box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 0 0 4px rgba(246,222,149,.18),0 28px 50px -30px rgba(150,90,0,.6)!important}
+html body section#kopiThanks.kopi-thanks::before{content:"";position:absolute;left:28px;right:28px;top:0;height:2px;border-radius:0 0 4px 4px;background:linear-gradient(90deg,transparent,#E9B949 30%,#FFF1B8 50%,#E9B949 70%,transparent);pointer-events:none}
+html body section#kopiThanks.kopi-thanks .kt-h{display:flex!important;align-items:center;gap:10px;margin:2px 0 16px!important;font:800 12px/1.2 var(--font,system-ui)!important;letter-spacing:.14em!important;text-transform:uppercase;background:linear-gradient(90deg,#8A5200,#C98A1B 55%,#8A5200);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent}
+html body section#kopiThanks.kopi-thanks .kt-h::before{content:"\2726";flex:none;font-size:14px;-webkit-text-fill-color:#C98A1B;color:#C98A1B}
+html body section#kopiThanks.kopi-thanks .kt-h::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#E4C777,transparent)}
+html body section#kopiThanks.kopi-thanks .kopi-quote{gap:16px!important;padding:2px 2px 6px!important}
+html body section#kopiThanks.kopi-thanks .kopi-quote figure{border:1.5px solid transparent!important;border-radius:22px!important;background:linear-gradient(160deg,#FFFFFF 0%,#FFFAEA 100%) padding-box,linear-gradient(140deg,#F8E4A6,#D9A441 45%,#F3D98C) border-box!important;box-shadow:0 1px 0 #fff inset,0 18px 30px -20px rgba(150,90,0,.65),0 2px 6px rgba(150,90,0,.08)!important;padding:20px 24px 20px 20px!important;gap:16px!important}
+html body section#kopiThanks.kopi-thanks .kopi-quote figure:hover{box-shadow:0 1px 0 #fff inset,0 24px 36px -20px rgba(150,90,0,.75),0 3px 10px rgba(150,90,0,.12)!important}
+html body section#kopiThanks.kopi-thanks .kopi-quote figure::before{content:"\201C";right:18px!important;top:-8px!important;font:700 84px/1 Georgia,"Times New Roman",serif!important;background:linear-gradient(180deg,#F3C94F,#D9A441);-webkit-background-clip:text;background-clip:text;color:#E9C25E!important;-webkit-text-fill-color:transparent;opacity:.7!important}
+html body section#kopiThanks.kopi-thanks .kq-av{width:50px!important;height:50px!important;font:800 19px var(--font,inherit)!important;box-shadow:0 0 0 3px #FFFBEF,0 0 0 5px #D9A441,0 8px 14px -4px rgba(150,90,0,.5)!important}
+html body section#kopiThanks.kopi-thanks .kq-nm{font-size:calc(16px * var(--fs,1))!important;color:#2B1B05!important}
+html body section#kopiThanks.kopi-thanks .kq-nm::after{content:"\2605  Kontributor"!important;padding:3px 11px!important;background:linear-gradient(135deg,#FCEBAE,#EFC152)!important;color:#5A3300!important;font-size:calc(10.5px * var(--fs,1))!important;letter-spacing:.05em!important;text-transform:uppercase;box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 3px 8px -3px rgba(170,110,10,.55)}
+html body section#kopiThanks.kopi-thanks .kq-ms{font-family:Georgia,"Times New Roman",serif!important;font-style:italic;font-size:calc(16px * var(--fs,1))!important;line-height:1.55!important;color:#4F3B1F!important}
+/* bar kontributor */
+html body section#kopiThanks.kopi-thanks .kopi-wall{border:1.5px solid #B9892A!important;border-radius:20px!important;background:linear-gradient(135deg,#1B2744 0%,#14203A 55%,#2A2414 130%)!important;box-shadow:0 1px 0 rgba(255,235,170,.25) inset,0 18px 30px -18px rgba(20,32,58,.8)!important;padding:14px 16px!important}
+html body section#kopiThanks.kopi-thanks .kopi-wall:hover{border-color:#E9B949!important;box-shadow:0 1px 0 rgba(255,235,170,.3) inset,0 22px 34px -18px rgba(20,32,58,.9)!important}
+html body section#kopiThanks.kopi-thanks .kopi-wall::after{background:linear-gradient(105deg,transparent 38%,rgba(255,220,130,.22) 50%,transparent 62%)!important}
+html body section#kopiThanks.kopi-thanks .kw-sum b{color:#FFF1C9!important}
+html body section#kopiThanks.kopi-thanks .kw-sum small{color:#C9B98C!important}
+html body section#kopiThanks.kopi-thanks .kopi-wall .kw-stack i{border-color:#E4B84F!important;box-shadow:0 3px 8px -2px rgba(0,0,0,.55)!important}
+html body section#kopiThanks.kopi-thanks .kopi-wall .kw-go{width:32px!important;height:32px!important;background:linear-gradient(135deg,#FCEBAE,#E9B949)!important;box-shadow:0 4px 10px -3px rgba(233,185,73,.6)}
+html body section#kopiThanks.kopi-thanks .kopi-wall:hover .kw-go{background:linear-gradient(135deg,#FFF3C2,#F1C554)!important}
+html body section#kopiThanks.kopi-thanks .kopi-wall .kw-go::after{color:#4A2A00!important}
+/* dark */
+html[data-theme=dark] body section#kopiThanks.kopi-thanks{background:radial-gradient(120% 100% at 0% 0%,#232014 0%,#161B2A 55%,#1A1A22 100%) padding-box,linear-gradient(135deg,#6B5420 0%,#E9B949 40%,#6B5420 70%,#A87B24 100%) border-box!important;box-shadow:0 0 0 4px rgba(233,185,73,.06),0 28px 50px -30px rgba(0,0,0,.9)!important}
+html[data-theme=dark] body section#kopiThanks.kopi-thanks .kt-h{background:linear-gradient(90deg,#FFD27A,#F1B13B 55%,#FFD27A);-webkit-background-clip:text;background-clip:text}
+html[data-theme=dark] body section#kopiThanks.kopi-thanks .kt-h::after{background:linear-gradient(90deg,#6B5420,transparent)}
+html[data-theme=dark] body section#kopiThanks.kopi-thanks .kopi-quote figure{background:linear-gradient(160deg,#1D2233 0%,#161B2A 100%) padding-box,linear-gradient(140deg,#6B5420,#E9B949 45%,#7A5F22) border-box!important;box-shadow:0 1px 0 rgba(255,235,170,.06) inset,0 18px 30px -20px rgba(0,0,0,.9)!important}
+html[data-theme=dark] body section#kopiThanks.kopi-thanks .kq-av{box-shadow:0 0 0 3px #161B2A,0 0 0 5px #E9B949,0 8px 14px -4px rgba(0,0,0,.7)!important}
+html[data-theme=dark] body section#kopiThanks.kopi-thanks .kq-nm{color:#FFF1C9!important}
+html[data-theme=dark] body section#kopiThanks.kopi-thanks .kq-ms{color:#E2D5B8!important}
+html[data-theme=dark] body section#kopiThanks.kopi-thanks .kopi-quote figure::before{opacity:.45!important}
+@media (max-width:700px){html body section#kopiThanks.kopi-thanks{border-radius:22px!important}html body section#kopiThanks.kopi-thanks .kopi-quote figure{padding:16px 18px 16px 16px!important;gap:12px!important}html body section#kopiThanks.kopi-thanks .kq-av{width:44px!important;height:44px!important;font-size:17px!important}html body section#kopiThanks.kopi-thanks .kq-ms{font-size:calc(15px * var(--fs,1))!important}}
+@media (prefers-reduced-motion:reduce){html body section#kopiThanks.kopi-thanks .kopi-wall::after{animation:none!important}}
