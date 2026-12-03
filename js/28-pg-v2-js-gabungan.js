@@ -67,7 +67,7 @@ try{
 (function(){"use strict";
 var P=document.getElementById("bpPanel");if(!P)return;
 var FULL={twk:150,tiu:175,tkp:225},GN={twk:"TWK",tiu:"TIU",tkp:"TKP"},GK=["twk","tiu","tkp"],COL={twk:"#35A7A9",tiu:"#D9892A",tkp:"#7F63C4"},DEF={twk:130,tiu:140,tkp:180};
-var RK="https://script.google.com/macros/s/AKfycbw8SKcG2Ian7RSR7uLAM-ZiOycwEjajdWQIdV_4citklG-0vGBUAPoPnnppaQ9Qcs5qtA/exec";
+var RK="https://script.google.com/macros/s/AKfycbzhLON5RvUa1jgxbmbXen31Em8GqUvEDlGL_XHwJWOSN7FNhCu3JaXw-46v-zIcdhHm6g/exec";
 var st={rk:null,busy:false};
 function ls(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
 function raw(k){try{return localStorage.getItem(k)||""}catch(e){return""}}
